@@ -1,0 +1,18 @@
+# Секрети
+.env
+
+# Віртуальне оточення
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Дані та артефакти (не комітимо)
+data/
+embeddings/
+arxiv-metadata-oai-snapshot.json
+*.zip
